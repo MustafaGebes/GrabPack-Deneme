@@ -31,5 +31,12 @@ Recordings/
 .DS_Store
 Thumbs.db
 
+# Local backups
+_qoder_yedek/
+Logs/
+
 # Large web build data tracked via Git LFS instead of ignored
 # (keep GrabPackWebGL/WebGLBuild)
+# Windows build artifacts
+GrabPackTestArena1.exe/
+*.exe
